@@ -1,0 +1,316 @@
+/* .App {
+  text-align: center;
+}
+
+.App-logo {
+  height: 40vmin;
+  pointer-events: none;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .App-logo {
+    animation: App-logo-spin infinite 20s linear;
+  }
+}
+
+.App-header {
+  background-color: #282c34;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  font-size: calc(10px + 2vmin);
+  color: white;
+}
+
+.App-link {
+  color: #61dafb;
+}
+
+@keyframes App-logo-spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+} */
+
+
+/*................................................password generator................................*/
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap');
+
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family:'Poppins',sans-serif;
+}
+
+.passwordbox{
+  height:100vh;
+  width:100%;
+
+  display:flex;
+  justify-content:center;
+  align-items:center;
+
+  background:
+  linear-gradient(
+    135deg,
+    #001f3f,
+    #003566,
+    #00509d,
+    #00b4d8
+  );
+
+  overflow:hidden;
+}
+
+.dabba{
+  width:450px;
+  padding:30px;
+
+  border-radius:25px;
+
+  background:rgba(255,255,255,0.08);
+
+  backdrop-filter:blur(18px);
+
+  border:1px solid rgba(255,255,255,0.2);
+
+  box-shadow:   /*opacity  0: full transperant  ,  1:full visible , 0 and 1 beetween : half*/
+  8px 8px 32px rgba(0,0,0,1), /*without inset bahar shadow aavshe */
+  inset 0 1px 1px rgba(255,255,255,0.1);  /*inset shadow ko component ke andar dalta he normaly shadow bahar hota hee*/
+
+  color:white;
+
+  transition:0.1s;
+}
+
+.dabba:hover{
+  transform:translateY(-5px); /*component ne khasedva mate..*/
+  box-shadow: 
+   0 15px 40px rgba(0,0,0,4665);  /*box ne shading appva mate and is opacityy.. */
+}
+
+.dabba h1{
+  text-align:center;
+  font-size:32px;
+  font-weight:600;
+  margin-bottom:30px;
+  letter-spacing:1px;
+
+  background:linear-gradient(180deg,#ffffff,#90e0ef);
+  -webkit-background-clip:text;                             /*these three line convert our text into profesional 
+                                                                      bagdround color effect..?*/
+  -webkit-text-fill-color:transparent;
+}
+
+.passwordboxin{
+  display:flex;
+  gap:12px;
+  margin-bottom:30px;
+}
+
+.passwordboxin input{    /*for proffesional use :  it automatically take place which is empty...*/
+  flex:1;  /*input bakini badhi empty space lay leshe..*/
+}
+
+input{
+  height:45px;
+  border:none;
+  outline:none;
+
+  border-radius:12px;
+
+  padding:0 15px;
+
+  font-size:16px;
+  font-weight:500;
+
+  background:rgba(255,255,255,0.15);
+
+  color:white;
+
+  border:1px solid rgba(255,255,255,0.15);
+
+  backdrop-filter:blur(10px);
+}
+
+input::placeholder{
+  color:#d9d9d9;
+}
+
+.passwordboxin button{
+  width:90px;
+
+  border:none;
+  border-radius:12px;
+
+  cursor:pointer;
+
+  font-size:15px;
+  font-weight:600;
+
+  color:white;
+
+  background:
+  linear-gradient(
+    135deg,
+    #00c6ff,
+    #0072ff
+  );
+
+  box-shadow:
+  0 4px 15px rgba(0,114,255,0.4);
+
+  transition:0.3s;
+}
+
+.passwordboxin button:hover{
+  transform:scale(1.05);
+}
+
+.passlength{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+
+  margin-top:20px;
+}
+
+.passlength label{
+  font-size:16px;
+  font-weight:500;
+  letter-spacing:0.3px;
+}
+
+.passlength input[type="number"]{
+  width:70px;
+  text-align:center;
+}
+
+.passlength input[type="checkbox"]{
+  width:20px;
+  height:20px;
+
+  accent-color:#00c6ff;  /*accent-color form elements ka highlight color change karta hai ✅
+
+                                                Mostly used for:
+
+                                                checkbox
+                                                radio button
+                                                range slider
+                                                progress ba                 */
+}
+
+.my{
+  width:100%;
+  height:50px;
+
+  margin-top:35px;
+
+  border:none;
+  border-radius:15px;
+
+  cursor:pointer;
+
+  font-size:17px;
+  font-weight:600;
+  letter-spacing:1px;
+
+  color:white;
+
+  background:
+  linear-gradient(
+    135deg,
+    #00c6ff,
+    #0072ff,
+    #001d3d
+  );
+
+  box-shadow:
+  0 8px 25px rgba(0,114,255,0.45);
+
+  transition:0.4s;
+}
+
+.my:hover{
+  transform:translateY(-3px) scale(1.02);
+
+  box-shadow:
+  0 12px 30px rgba(0,114,255,1); /* without inset shadow applt only outside..?*/
+}
+
+
+
+
+/*.............................................weather forcasting...................................*/
+
+body{
+  margin:0;
+  font-family:sans-serif;
+  background:linear-gradient(
+  135deg,
+  #0f0c29,
+  #302b63,
+  #24243e,
+  #00c6ff,
+  #0072ff
+  );
+  height:100vh;
+}
+
+.app{
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  height:100vh;
+}
+
+.glass{
+  width:400px;
+  padding:30px;
+  border-radius:25px;
+  backdrop-filter:blur(15px);
+  background:rgba(255,255,255,0.1);
+  border:1px solid rgba(255,255,255,0.2);
+  box-shadow:0 8px 32px rgba(0,0,0,0.3);
+  color:white;
+}
+
+.searchBox{
+  display:flex;
+  gap:10px;
+}
+
+.searchBox input{
+  flex:1;
+  padding:12px;
+  border:none;
+  border-radius:10px;
+  outline:none;
+}
+
+.searchBox button{
+  border:none;
+  padding:12px 20px;
+  border-radius:10px;
+  cursor:pointer;
+  background:#00c6ff;
+  color:white;
+  font-weight:bold;
+}
+
+.weatherCard{
+  margin-top:25px;
+  text-align:center;
+}
+
+.details{
+  display:flex;
+  justify-content:space-between;
+  margin-top:20px;
+}

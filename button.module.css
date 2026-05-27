@@ -1,0 +1,27 @@
+.btn1
+{
+    border:1px solid red;
+    background-color: aqua;
+    margin-left:90%;
+}
+
+.div
+{
+    background-color: yellow;
+    color:black;
+    width:40%;
+    transition: 1s;
+    left:-100%;
+    list-style: none;
+    height: 100vh;
+    position:fixed;
+}
+.active
+{
+    left:0%;
+}
+.div ul li
+{
+    list-style: none;
+    padding: 10px 0px;
+}
